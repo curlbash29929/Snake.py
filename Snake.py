@@ -44,7 +44,6 @@ def menu(rekord):
         stroki += [("\033[7m " if nomer == vybor else "  ") + punkt + ("\033[0m" if nomer == vybor else "") for nomer, punkt in enumerate(punkty)]
         ramka("Snake.py", stroki, True)
         knop = knopka()
-        #тут переделать мб 
         if knop in ("verh", b"w", b"k"): vybor = (vybor - 1) % len(punkty)
         elif knop in ("niz", b"s"): vybor = (vybor + 1) % len(punkty)
         elif knop in (b"\r", b"\n"):
